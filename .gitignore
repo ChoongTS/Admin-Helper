@@ -1,0 +1,12 @@
+.env
+venv/
+__pycache__/
+*.pyc
+data/receipts/*.md
+data/exports/*.xlsx
+*.log
+.vscode/
+.idea/
+
+# local-only notes (real server details)
+*.local.md

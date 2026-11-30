@@ -1,0 +1,17 @@
+[Unit]
+Description=Admin Helper Telegram Bot
+After=network.target
+
+[Service]
+Type=simple
+User=<user>
+WorkingDirectory=/home/<user>/admin_helper
+EnvironmentFile=/home/<user>/admin_helper/.env
+ExecStart=/home/<user>/admin_helper/venv/bin/python /home/<user>/admin_helper/app.py
+Restart=on-failure
+RestartSec=10
+StandardOutput=append:/home/<user>/admin_helper/admin_helper.log
+StandardError=append:/home/<user>/admin_helper/admin_helper.log
+
+[Install]
+WantedBy=multi-user.target
